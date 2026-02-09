@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Box Example</title>
+  <style>
+    body {
+      height: 100vh;                /* fixed height: full viewport */
+      margin: 0;
+      display: flex;                /* use flexbox for centering */
+      justify-content: center;      /* center horizontally */
+      align-items: center;          /* center vertically */
+      background-color: #f0f2f5;    /* light background for contrast */
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      width: 40%;                   /* 40% of screen width */
+      height: 60%;                  /* 60% of screen height */
+      background-color: #333;       /* dark box for contrast */
+      color: #fff;                  /* white text for readability */
+      display: flex;                /* align content inside */
+      flex-direction: column;       /* stack content vertically */
+      justify-content: center;      /* center vertically inside box */
+      align-items: center;          /* center horizontally inside box */
+      border-radius: 10px;          /* rounded corners */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* subtle shadow */
+      text-align: center;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Centered Box</h2>
+    
+  </div>
+</body>
+</html>
